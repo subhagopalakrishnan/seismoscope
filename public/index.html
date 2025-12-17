@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#050508" />
+    <meta name="description" content="SeismoScope - Real-time earthquake tracker and seismic risk analyzer. Monitor earthquakes worldwide with live data from USGS, view statistics, and analyze seismic risk for any location." />
+    <meta name="keywords" content="earthquake, seismic, tracker, USGS, bay area, california, prediction, risk analysis" />
+    <meta property="og:title" content="SeismoScope | Real-time Earthquake Intelligence" />
+    <meta property="og:description" content="Monitor earthquakes worldwide, view statistics, and analyze seismic risk for any location." />
+    <meta property="og:type" content="website" />
+    <meta name="author" content="Subha Gopalakrishnan" />
+    <title>SeismoScope | Real-time Earthquake Intelligence</title>
+    
+    <!-- Google Analytics 4 - Replace G-XXXXXXXXXX with your Measurement ID -->
+    <script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+    <script>
+      window.dataLayer = window.dataLayer || [];
+      function gtag(){dataLayer.push(arguments);}
+      gtag('js', new Date());
+      gtag('config', 'G-XXXXXXXXXX');
+    </script>
+    
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+    <style>
+      /* Preload styles to prevent FOUC */
+      body {
+        background: #050508;
+        margin: 0;
+      }
+      #root {
+        min-height: 100vh;
+      }
+      /* Loading placeholder */
+      .app-loading {
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        min-height: 100vh;
+        background: #050508;
+        color: #a8a9b4;
+        font-family: 'Outfit', sans-serif;
+      }
+      .loading-content {
+        text-align: center;
+      }
+      .loading-spinner {
+        width: 50px;
+        height: 50px;
+        border: 3px solid #141420;
+        border-top-color: #ff6b35;
+        border-radius: 50%;
+        animation: spin 1s linear infinite;
+        margin: 0 auto 1rem;
+      }
+      @keyframes spin {
+        to { transform: rotate(360deg); }
+      }
+    </style>
+  </head>
+  <body>
+    <noscript>You need to enable JavaScript to run this app.</noscript>
+    <div id="root">
+      <div class="app-loading">
+        <div class="loading-content">
+          <div class="loading-spinner"></div>
+          <p>Loading SeismoScope...</p>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
